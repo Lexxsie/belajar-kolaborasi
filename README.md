@@ -1,2 +1,2 @@
 # belajar-kolaborasi
-Progress belajar GitHub
+Hari ini belajar cara kolaborasi dengan tim
